@@ -15,7 +15,7 @@ Gemini Clone is an AI-powered web application inspired by Google Gemini, built t
 
 Frontend: React.js, Tailwind CSS
 
-Backend: Node.js / Express (if used)
+Backend: Node.js 
 
 API: Gemini API (Google AI Studio)
 
