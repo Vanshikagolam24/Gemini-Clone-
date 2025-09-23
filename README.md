@@ -1,5 +1,6 @@
 🌌 Gemini Clone
-Gemini Clone – A React-based chatbot application using Google’s Generative AI API (Gemini 1.5 Flash). Features include state management with React Context, async API calls, and a smooth UI for AI-generated responses.
+
+ A React-based chatbot application using Google’s Generative AI API (Gemini 1.5 Flash). Features include state management with React Context, async API calls, and a smooth UI for AI-generated responses.
 Gemini Clone is an AI-powered web application inspired by Google Gemini, built to provide a smooth and interactive chatbot experience with a clean, modern UI.
 
 📱 Features
